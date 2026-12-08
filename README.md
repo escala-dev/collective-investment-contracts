@@ -1,6 +1,6 @@
 # Collective Investment — Soroban contracts
 
-> **APIs & Integration:** For the APIs that consume these smart contracts, see the [Collective Investment Contracts repository](https://github.com/escala-dev/collective-investment-contracts.git).
+> **APIs & Integration:** For the APIs that consume these smart contracts, see the [Collective Investment API Documentation (Swagger)](https://staging-collectiveinvestment.api.escalahq.com/api-docs/).
 
 Public Rust source code for the Soroban smart contracts used by the Collective
 Investment project.
